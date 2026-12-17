@@ -1,0 +1,1 @@
+ALTER TABLE `issues` ADD `head_ref_name` text;

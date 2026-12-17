@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LaunchAgent template for oparna. Do not install this file by hand: `npm run install-agent`
+  renders it into ~/Library/LaunchAgents/{{LABEL}}.plist with this machine's paths filled in, and
+  loads it. Re-run install-agent after pulling a change to this template.
+
+  A cockpit you check from your phone cannot have "is it running?" as a question you think about,
+  so this starts it at login and restarts it if it dies.
+
+  Paths are absolute because launchd runs with almost no environment: no PATH, no shell profile,
+  no nvm. That is why they are generated rather than written here.
+-->
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>{{LABEL}}</string>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>{{NODE}}</string>
+      <string>{{REPO_DIR}}/node_modules/.bin/next</string>
+      <string>start</string>
+      <string>-p</string>
+      <string>{{PORT}}</string>
+      <string>-H</string>
+      <string>0.0.0.0</string>
+    </array>
+
+    <!-- next reads .env from here, and the SQLite path in .env is repo-relative. -->
+    <key>WorkingDirectory</key>
+    <string>{{REPO_DIR}}</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+      <key>NODE_ENV</key>
+      <string>production</string>
+      <!--
+        Built by install-agent from wherever `gh`, `tmux`, `claude` and `node` were found, plus the
+        system dirs. Missing `claude` here is the failure that hides: `npm run dev` inherits a login
+        shell's PATH and works perfectly, then the same code under launchd cannot find the binary.
+      -->
+      <key>PATH</key>
+      <string>{{PATH}}</string>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Restart if it exits for any reason. -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- Don't spin if it's crash-looping on a bad build. -->
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+
+    <key>StandardOutPath</key>
+    <string>{{LOG_DIR}}/oparna.log</string>
+    <key>StandardErrorPath</key>
+    <string>{{LOG_DIR}}/oparna.error.log</string>
+  </dict>
+</plist>

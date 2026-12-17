@@ -1,0 +1,1 @@
+ALTER TABLE `issues` ADD `author_avatar_url` text;

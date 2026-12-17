@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX `views_tab_name` ON `views` (`tab`,`name`);

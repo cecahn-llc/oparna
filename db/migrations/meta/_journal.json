@@ -1,0 +1,160 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1785451631443,
+      "tag": "0000_reflective_bishop",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1785451838889,
+      "tag": "0001_short_purifiers",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1785456042959,
+      "tag": "0002_tricky_phalanx",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1785459106516,
+      "tag": "0003_naive_the_enforcers",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1785514981318,
+      "tag": "0004_medical_blacklash",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1785524085160,
+      "tag": "0005_glamorous_captain_cross",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1785601010073,
+      "tag": "0006_minor_dormammu",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1785861377622,
+      "tag": "0007_special_dark_phoenix",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1785874725465,
+      "tag": "0008_salty_black_queen",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1785890948280,
+      "tag": "0009_many_hellion",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1789776581819,
+      "tag": "0010_clear_lizard",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1789776591576,
+      "tag": "0011_unique_blue_blade",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1789776605334,
+      "tag": "0012_ambiguous_nighthawk",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1789939879684,
+      "tag": "0013_mute_red_shift",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1795028370578,
+      "tag": "0014_flawless_crystal",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "6",
+      "when": 1797356448534,
+      "tag": "0015_dear_shatterstar",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "6",
+      "when": 1797356832531,
+      "tag": "0016_real_hellfire_club",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "6",
+      "when": 1797358182993,
+      "tag": "0017_bored_stark_industries",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "6",
+      "when": 1797359562929,
+      "tag": "0018_cool_mephisto",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "6",
+      "when": 1797372586798,
+      "tag": "0019_unknown_dark_beast",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "6",
+      "when": 1797374440110,
+      "tag": "0020_bent_madripoor",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "6",
+      "when": 1797378992681,
+      "tag": "0021_parallel_red_ghost",
+      "breakpoints": true
+    }
+  ]
+}

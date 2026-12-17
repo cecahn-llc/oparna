@@ -1,0 +1,57 @@
+{
+  "name": "oparna",
+  "version": "0.1.0",
+  "description": "A phone-friendly cockpit for the GitHub repos on your Mac: issues, PRs, and Claude Code Remote Control sessions.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cecahn-llc/oparna.git"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node --env-file-if-exists=.env scripts/start.mjs",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.mjs",
+    "probe": "node --env-file-if-exists=.env --import tsx scripts/probe.ts",
+    "install-agent": "node --env-file-if-exists=.env scripts/install-agent.mjs",
+    "uninstall-agent": "node scripts/uninstall-agent.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.0",
+    "drizzle-orm": "^0.45.2",
+    "lucide-react": "^1.28.0",
+    "next": "^16.5.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "drizzle-kit": "^0.31.10",
+    "eslint": "^9",
+    "eslint-config-next": "^16.5.2",
+    "tailwindcss": "^4",
+    "tsx": "^4.20.3",
+    "typescript": "^5",
+    "vitest": "^3.2.4"
+  },
+  "allowScripts": {
+    "better-sqlite3": true,
+    "esbuild": true,
+    "unrs-resolver": true,
+    "fsevents": false
+  }
+}

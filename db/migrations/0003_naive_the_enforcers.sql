@@ -1,0 +1,1 @@
+ALTER TABLE `item_assignees` ADD `name` text;
